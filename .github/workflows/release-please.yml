@@ -28,7 +28,7 @@ jobs:
       # Pinned to a commit rather than a tag: a moving tag is a supply-chain
       # hole, and OpenSSF Scorecard's Pinned-Dependencies check looks for this.
       - id: release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
@@ -55,7 +55,7 @@ jobs:
           # Nothing here pushes; the upload uses an explicit token below rather
           # than credentials left behind in .git/config.
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           cache: npm
